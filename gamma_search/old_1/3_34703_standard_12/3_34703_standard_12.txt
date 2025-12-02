@@ -1,0 +1,27 @@
+Population size: 100 
+gamma range: [0, 12] 
+gamma step: 0.5 
+Number of trials: 30 
+
+Evolution function kwargs: 
+	 gens: 200 
+	 elitism: True 
+	 fitness_sharing: 0 
+	 early_stopping: 0 
+	 selection_type: 0 
+	 tour_size: 5 
+	 xo_prob: 0.9 
+	 xo_type: 0 
+	 window_size: 0 
+	 boundary_tol: 1e-06 
+	 mutation_types: [1, 0, 0] 
+	 mut_ball_type: 0 
+	 mut_prob: 0.2 
+	 ms: 0.2 
+	 mutation_patience: -1 
+	 minimum_search: 0 
+	 best_ind_viz: 0 
+	 plots: 0 
+	 saves_id: None 
+	 verbose: False 
+	 seed: 1748274478430919905 

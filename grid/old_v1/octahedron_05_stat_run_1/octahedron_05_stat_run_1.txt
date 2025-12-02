@@ -1,0 +1,21 @@
+Population size: 100 
+Tuned parameter: pop_size 
+range of values tested: [100] 
+Number of trials: 100 
+
+Evolution function kwargs: 
+	 gens: 200 
+	 elitism: True 
+	 fitness_sharing: 0 
+	 early_stopping: 0 
+	 tour_size: 5 
+	 xo_prob: 0.9 
+	 mut_prob: 0.2 
+	 ms: 0.2 
+	 boundary_tol: 1e-06 
+	 mutation_patience: 20 
+Best pop_size found: 100 
+
+Significance testing: 
+
+Best parameter 100 not normal distributed. 

@@ -1,0 +1,32 @@
+Population size: 500 
+Tuned parameter: pop_size 
+range of values tested: [10, 50, 100, 500] 
+Number of trials: 30 
+
+Evolution function kwargs: 
+	 gens: 100 
+	 elitism: True 
+	 fitness_sharing: 0 
+	 early_stopping: 0 
+	 tour_size: 5 
+	 xo_prob: 0.9 
+	 mut_prob: 0.05 
+	 ms: 0.2 
+	 tol: 0.01 
+	 fold_tol: 0.001 
+Best pop_size found: 500 
+
+Significance testing: 
+
+Tests comparing 500 sample with 10 sample: 
+	 Levene test p-value: 4.960136784831044e-05 
+	 Average equality t-student test p-value: 1.3657045565552162e-19 
+	 Average inequality t-student test p-value: 6.828522782776081e-20 
+Tests comparing 500 sample with 50 sample: 
+	 Levene test p-value: 2.5009367659554764e-10 
+	 Average equality t-student test p-value: 9.226268816165255e-11 
+	 Average inequality t-student test p-value: 4.6131344080826274e-11 
+Tests comparing 500 sample with 100 sample: 
+	 Levene test p-value: 3.807859472268273e-07 
+	 Average equality t-student test p-value: 3.6450761685464337e-09 
+	 Average inequality t-student test p-value: 1.8225380842732168e-09 

@@ -1,0 +1,26 @@
+Population size: 100 
+Number of trials: 100 
+
+Evolution function kwargs: 
+	 gens: 200 
+	 elitism: True 
+	 fitness_sharing: 0.3177675615661537 
+	 early_stopping: 0 
+	 selection_type: 0 
+	 tour_size: 6 
+	 xo_prob: 0.38731785997088586 
+	 xo_type: 0 
+	 window_size: 0 
+	 boundary_tol: 1e-06 
+	 mutation_types: [0.15541750403940652, 0.5303250964507057, 0.31425739950988774] 
+	 mut_ball_type: 0 
+	 mut_prob: 0.45469474677438093 
+	 ms: 3.413190287256646 
+	 mutation_patience: -1 
+	 opt_options: {'method': 'Powell', 'maxiter': None} 
+	 minimum_search: 1 
+	 best_ind_viz: 0 
+	 plots: 0 
+	 saves_id: None 
+	 verbose: False 
+	 seed: 1752508211147811411 

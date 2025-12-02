@@ -1,0 +1,23 @@
+Population size: 100 
+Tuned parameter: mutation_patience 
+range of values tested: [-1, 20] 
+Number of trials: 30 
+
+Evolution function kwargs: 
+	 gens: 100 
+	 elitism: True 
+	 fitness_sharing: 0 
+	 early_stopping: 0 
+	 tour_size: 5 
+	 xo_prob: 0.9 
+	 mut_prob: 0.2 
+	 ms: 0.2 
+	 boundary_tol: 1e-06 
+	 mutation_patience: 20 
+Best mutation_patience found: -1 
+
+Significance testing: 
+
+Best parameter -1 not normal distributed. 
+Tests comparing -1 sample with 20 sample: 
+	 Wilcoxon Rank-Sum Test p-value: 0.42959195713721887 
